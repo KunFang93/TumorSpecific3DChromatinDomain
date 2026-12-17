@@ -26,7 +26,7 @@ Paper is now published in Cell Report. If it helps your research, please conside
 ## Contact Us
 Kun Fang: kf2799@cumc.columbia.edu; Victor Jin: vjin@mcw.edu
 
-### Publications Using Data in this study
+## Publications Using Data in this study
 The datasets provided in this repository have been used in the following
 published studies:
 ```
