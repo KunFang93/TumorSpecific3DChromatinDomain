@@ -25,3 +25,10 @@ Paper is now published in Cell Report. If it helps your research, please conside
 ```
 ## Contact Us
 Kun Fang: kf2799@cumc.columbia.edu; Victor Jin: vjin@mcw.edu
+
+### Publications Using Data in this study
+The datasets provided in this repository have been used in the following
+published studies:
+```
+Tsukamoto et al. (2026). Cross-Species BAC Transgenesis Reveals Long-Range Regulation Drives Variation in Brain Oxytocin Receptor Expression and Social Behaviors. eLife. DOI: 10.7554/eLife.109080
+```
